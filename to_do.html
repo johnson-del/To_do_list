@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>My_To_Do_Program</title>
+  <link href="to_do.css" rel="stylesheet">
+</head>
+<body>
+  <main class="app">
+    <p class="topline">
+      <span class="spark" aria-hidden="true">🔷</span> A little progress at a time
+    </p>
+    <h1>Make Room For<br>Important Things</h1>
+    <p class="subtitle">
+      Planning your day is the best approach
+    </p>
+
+    <section class="board" aria-label="To-do list">
+      <form class="add-form" id="add-form">
+        <span class="add-mark" aria-hidden="true">+</span>
+        <input id="new-task" type="text" maxlength="160" placeholder="Click here to add a task…" aria-label="Add a task" autocomplete="off">
+      </form>
+      <ul class="task-list" id="task-list" aria-live="polite"></ul>
+      <div class="board-footer">
+        <span id="remaining" aria-live="polite"></span>
+        <nav class="filters" aria-label="Filter tasks">
+          <button class="filter active" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter" type="button" data-filter="active" aria-pressed="false">Open</button>
+          <button class="filter" type="button" data-filter="completed" aria-pressed="false">Done</button>
+        </nav>
+        <button class="clear" id="clear-completed" type="button" hidden>Clear done</button>
+      </div>
+    </section>
+    <p class="hint">
+      Your list is always here
+    </p>
+  </main>
+  <script src="to_do.js"></script>
+</body>
+<footer>©️Johnson™️<br>📩johnsononchieku161@gmail.com</footer>
+</html>
