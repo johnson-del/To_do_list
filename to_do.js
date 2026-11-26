@@ -1,9 +1,6 @@
 
     const STORAGE_KEY = "little-by-little-tasks";
     const examples = [
-      { id: 1, text: "Take a proper lunch break", completed: false },
-      { id: 2, text: "Send the note I've been meaning to write", completed: true },
-      { id: 3, text: "Put fresh sheets on the bed", completed: false }
     ];
 
     let tasks = loadTasks();
